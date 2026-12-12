@@ -1,0 +1,48 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+secrets.h
+config_local.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*serviceAccount*.json
+google-services.json
+GoogleService-Info.plist
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Build & dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+.pio/
+*.o
+*.elf
+*.bin
+*.hex
+
+# AI tooling
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursorrules
+.cursor/
+graphify-out/
+
+# Third-party 3D model (CC BY-NC, not redistributed here)
+*.3mf
